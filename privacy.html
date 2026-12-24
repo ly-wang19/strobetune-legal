@@ -25,7 +25,7 @@ h1, h2 { line-height: 1.2; }
 <ul>
 <li><strong>Usage events.</strong> When the app opens, setup finishes, a string is first tuned, the Pro screen appears, a purchase button is tapped or a purchase succeeds, the app sends an event to suishiai.com. It contains the app name and version, the event name and step, your language and region setting, the offer variant and a random code. The code is created each time the app starts and is not kept. Events do not include your name, account, advertising identifier, audio or tuning data, and are not used for tracking or advertising.</li>
 <li><strong>Offer settings.</strong> The app asks suishiai.com for Pro screen settings and sends a random group number from 0 to 99 and, if one is active, the name of the offer variant.</li>
-<li><strong>Access codes.</strong> If you redeem an access code or restore access by email, the app sends that code or email address to suishiai.com to check it. Afterwards the app rechecks the access from time to time. If you never use this feature, nothing is sent.</li>
+<li><strong>Access codes (versions before 2.0).</strong> Older versions could redeem an access code or restore access by email, which sent that code or address to suishiai.com to check it. Version 2.0 and later do not have this feature and send neither.</li>
 </ul>
 <p>These connections necessarily reveal your network address to the server, which uses it for delivery and to prevent abuse.</p>
 
